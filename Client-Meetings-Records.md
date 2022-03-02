@@ -1,5 +1,5 @@
 # This is a record of our meetings with our clients
-## Our clients are: Irina Petina (non-technical) and Mohammed Nur (Technical)
+## Our clients are: Irina Petina [613-868-4918] (non-technical) and Batuhan Karagoz [613-884-2369] (Technical)
 ### Bear in mind recordings of these meetings began February (meetings did occur before but were largely informal, so were not recorded)
 
 
