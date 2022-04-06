@@ -33,6 +33,8 @@ Slow
 Pictures are of Reddit, not original
 Scroll concept good for the app, not for website.
 
+Grievances:
+-No option currently to distinguish via geolocation (for instance politics means domestic politics, but we have no way of giving you just Canadian politics at the moment).
 
 GENREAL:
 
@@ -75,6 +77,8 @@ Does not like the hashtags at all
 Overall grievances:
 -No design showcases how to select categories and filtering.
 -Focus on ads in showcase of UI, not necessarily the focus.
+-No option currently to distinguish via geolocation (for instance politics means domestic politics, but we have no way of giving you just Canadian politics at the moment).
+
 
 
 Overall suggestions:
